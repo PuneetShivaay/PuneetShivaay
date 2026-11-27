@@ -9,13 +9,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with **5+ years of professional experience**, focused primarily on frontend engineering and building maintainable, user-focused web applications.
+Software Engineer with **5+ years of professional experience** building enterprise web applications.
 
-- ⚛️ Working with **React.js, Next.js, JavaScript, and TypeScript**
-- 🧩 Interested in **reusable UI architecture, component design, and scalable frontend systems**
-- 🔌 Experience with **REST APIs, authentication flows, debugging, performance analysis, and production support**
-- 🤖 Expanding into **AI Engineering**, with hands-on projects around **Agentic AI, RAG, LLM applications, MCP, and AI agent SDKs**
-- 🌱 I learn best by building real projects and documenting what I discover
+Focused on React.js, Next.js, TypeScript, frontend architecture, performance optimization, and modern AI-powered applications.
 
 ## 🛠️ Tech Stack
 
@@ -67,35 +63,12 @@ I'm a Software Engineer with **5+ years of professional experience**, focused pr
 
 ## 🌟 Featured Projects
 
-### 🌐 [Convert Website into App](https://github.com/PuneetShivaay/Convert-Website-into-App)
-A **Flutter + Dart WebView template** for turning an existing responsive website into a cross-platform mobile app. Supports Android, iOS, and web project structures, with a configurable website URL and application title.
+🐾 [PetMets](https://github.com/PuneetShivaay/PetMets) Pet community and services platform. Live: https://www.petmets.in
 
-⭐ **26 stars** · 🍴 **14 forks**
+🧠 [SynapseFlow](https://github.com/PuneetShivaay/SynapseFlow) Graph-first AI Agent SDK in TypeScript.
 
-### 🐾 [PetMets](https://github.com/PuneetShivaay/PetMets)
-A pet community and services platform designed to help pet parents **connect with other pet owners, discover pet services, arrange playdates, and manage pet-related activities**.
+🔎 [CourseAI](https://github.com/PuneetShivaay/CourseAI) Advanced RAG system with citation-based retrieval.
 
-🌐 **Live:** https://www.petmets.in/
+🌐 [Convert Website into App](https://github.com/PuneetShivaay/Convert-Website-into-App) Flutter WebView template (26⭐ 14🍴)
 
-### 🧠 [SynapseFlow](https://github.com/PuneetShivaay/SynapseFlow)
-An in-progress **graph-first AI agent SDK in TypeScript** exploring graph-native memory, event-driven architecture, agent orchestration, tool execution, guardrails, and observability.
-
-### 🔎 [CourseAI](https://github.com/PuneetShivaay/CourseAI)
-An **Advanced RAG** system for searching SRT/VTT course subtitles and returning grounded answers with **lesson and timestamp citations**. Implements retrieval patterns including **HyDE, Step-Back Prompting, Parallel Query Fan-Out, and Reciprocal Rank Fusion (RRF)** using OpenAI and Qdrant.
-
-### 🤖 [Deep Learning Chatbot for Medical Assistance](https://github.com/PuneetShivaay/Deep-Learning-Based-Chatbot-For-Medical-Assistance)
-A Python deep-learning chatbot project that maps user-provided symptom inputs to possible disease classes using an artificial neural-network-based model.
-
-⭐ **17 stars** · 🍴 **14 forks**
-
-## 🤖 Currently Exploring
-
-**Agentic AI** · **LLMs** · **Retrieval-Augmented Generation (RAG)** · **Model Context Protocol (MCP)** · **AI Agent SDK Development** · **Evaluation & Observability**
-
-## 🌐 Portfolio
-
-Explore more of my work and experience:
-
-**https://puneetshivaay.vercel.app/**
-
-<p align="center"><b>Build. Learn. Improve. Repeat. 🚀</b></p>
+🤖 [Deep Learning Chatbot for Medical Assistance](https://github.com/PuneetShivaay/Deep-Learning-Based-Chatbot-For-Medical-Assistance) (17⭐ 14🍴)
