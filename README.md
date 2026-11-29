@@ -61,14 +61,3 @@ Focused on React.js, Next.js, TypeScript, frontend architecture, performance opt
 
 `Python` · `Flutter` · `Dart` · `SSO` · `SAML` · `Azure App Proxy` · `Google Apps Script`
 
-## 🌟 Featured Projects
-
-🐾 [PetMets](https://github.com/PuneetShivaay/PetMets) Pet community and services platform. Live: https://www.petmets.in
-
-🧠 [SynapseFlow](https://github.com/PuneetShivaay/SynapseFlow) Graph-first AI Agent SDK in TypeScript.
-
-🔎 [CourseAI](https://github.com/PuneetShivaay/CourseAI) Advanced RAG system with citation-based retrieval.
-
-🌐 [Convert Website into App](https://github.com/PuneetShivaay/Convert-Website-into-App) Flutter WebView template (26⭐ 14🍴)
-
-🤖 [Deep Learning Chatbot for Medical Assistance](https://github.com/PuneetShivaay/Deep-Learning-Based-Chatbot-For-Medical-Assistance) (17⭐ 14🍴)
